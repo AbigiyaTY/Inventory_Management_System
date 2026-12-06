@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>RegisterTourist</class>
+ <widget class="QDialog" name="RegisterTourist">
+  <property name="windowTitle"><string>Register Tourist for a Zlín Tour</string></property>
+  <property name="minimumSize"><size><width>590</width><height>610</height></size></property>
+  <property name="styleSheet"><string notr="true">QDialog { background: #f5f7fa; } QLabel { color: #233044; font-weight: 600; } QLineEdit, QTextEdit, QComboBox, QDateEdit { background: white; border: 1px solid #cbd5e1; border-radius: 5px; padding: 6px; } QPushButton { padding: 8px 18px; border-radius: 5px; }</string></property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item><widget class="QLabel" name="lblHeading"><property name="text"><string>Tourist and booking information</string></property><property name="styleSheet"><string notr="true">font-size: 18px; color: #173b63; padding: 4px;</string></property></widget></item>
+   <item>
+    <layout class="QFormLayout" name="formLayout">
+     <property name="fieldGrowthPolicy"><enum>QFormLayout::AllNonFixedFieldsGrow</enum></property>
+     <item row="0" column="0"><widget class="QLabel" name="lblFirstName"><property name="text"><string>First name *</string></property></widget></item>
+     <item row="0" column="1"><widget class="QLineEdit" name="txtFirstName"/></item>
+     <item row="1" column="0"><widget class="QLabel" name="lblMiddleName"><property name="text"><string>Middle name</string></property></widget></item>
+     <item row="1" column="1"><widget class="QLineEdit" name="txtMiddleName"/></item>
+     <item row="2" column="0"><widget class="QLabel" name="lblLastName"><property name="text"><string>Last name *</string></property></widget></item>
+     <item row="2" column="1"><widget class="QLineEdit" name="txtLastName"/></item>
+     <item row="3" column="0"><widget class="QLabel" name="lblPassport"><property name="text"><string>Passport / ID number</string></property></widget></item>
+     <item row="3" column="1"><widget class="QLineEdit" name="txtPassportNumber"/></item>
+     <item row="4" column="0"><widget class="QLabel" name="lblContact"><property name="text"><string>Contact number</string></property></widget></item>
+     <item row="4" column="1"><widget class="QLineEdit" name="txtContactNumber"/></item>
+     <item row="5" column="0"><widget class="QLabel" name="lblAddress"><property name="text"><string>Address / country</string></property></widget></item>
+     <item row="5" column="1"><widget class="QLineEdit" name="txtPermanentAddress"/></item>
+     <item row="6" column="0"><widget class="QLabel" name="lblPackage"><property name="text"><string>Select tour package *</string></property></widget></item>
+     <item row="6" column="1"><widget class="QComboBox" name="cmbChoosePackage"/></item>
+     <item row="7" column="0"><widget class="QLabel" name="lblVisitDate"><property name="text"><string>Visit date *</string></property></widget></item>
+     <item row="7" column="1"><widget class="QDateEdit" name="dateVisit"><property name="calendarPopup"><bool>true</bool></property><property name="displayFormat"><string>dd.MM.yyyy</string></property></widget></item>
+     <item row="8" column="0"><widget class="QLabel" name="lblStatus"><property name="text"><string>Booking status</string></property></widget></item>
+     <item row="8" column="1"><widget class="QComboBox" name="cmbBookingStatus"/></item>
+     <item row="9" column="0"><widget class="QLabel" name="lblPackageDescription"><property name="text"><string>Tour description</string></property></widget></item>
+     <item row="9" column="1"><widget class="QTextEdit" name="txtPackageDescription"><property name="readOnly"><bool>true</bool></property><property name="maximumSize"><size><width>16777215</width><height>95</height></size></property></widget></item>
+    </layout>
+   </item>
+   <item><widget class="QLabel" name="lblRequired"><property name="text"><string>* Required fields. Select a Zlín tour package and a visit date for each booking.</string></property><property name="styleSheet"><string notr="true">color: #64748b; font-size: 10px;</string></property></widget></item>
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <item><spacer name="buttonSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+     <item><widget class="QPushButton" name="btnReset"><property name="text"><string>Reset</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnRegister"><property name="text"><string>Register Tourist</string></property><property name="default"><bool>true</bool></property><property name="styleSheet"><string notr="true">background: #1769aa; color: white; font-weight: 600;</string></property></widget></item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

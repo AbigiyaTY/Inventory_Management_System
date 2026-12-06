@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>1000</width><height>700</height></rect></property>
+  <property name="minimumSize"><size><width>900</width><height>620</height></size></property>
+  <property name="windowTitle"><string>Zlín Tourism Management System</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet"><string notr="true">QWidget#centralwidget { background-image: url(:/images/pamatniktomasebati.jpg); background-position: center; background-repeat: no-repeat; }
+QLabel#lblTitle { color: white; font-size: 34px; font-weight: 800; background: rgba(15, 35, 57, 175); padding: 14px 22px; border-radius: 8px; }
+QLabel#lblSubtitle { color: white; font-size: 15px; background: rgba(15, 35, 57, 175); padding: 9px 16px; border-radius: 6px; }
+QPushButton { background: rgba(255,255,255,238); color: #173b63; border: 1px solid #d5e0eb; border-radius: 8px; font-size: 15px; font-weight: 700; padding: 16px; min-height: 74px; }
+QPushButton:hover { background: #eaf4fc; border: 2px solid #1769aa; }
+QPushButton:pressed { background: #d7e9f7; }</string></property>
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <property name="leftMargin"><number>38</number></property><property name="topMargin"><number>34</number></property><property name="rightMargin"><number>38</number></property><property name="bottomMargin"><number>36</number></property>
+    <item><widget class="QLabel" name="lblTitle"><property name="text"><string>Discover Zlín</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+    <item><widget class="QLabel" name="lblSubtitle"><property name="text"><string>Zlín Tourism Management System  |  Explore the city, discover its history, manage your tours</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+    <item>
+     <layout class="QHBoxLayout" name="statsLayout">
+      <property name="spacing"><number>16</number></property>
+      <item>
+       <widget class="QFrame" name="framePackages">
+        <property name="styleSheet"><string notr="true">QFrame#framePackages { background: rgba(15,35,57,205); border: 1px solid rgba(255,255,255,110); border-radius: 8px; }</string></property>
+        <layout class="QVBoxLayout" name="packageStatsLayout">
+         <item><widget class="QLabel" name="lblPackageCount"><property name="text"><string>0</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string notr="true">color: white; font-size: 25px; font-weight: 800;</string></property></widget></item>
+         <item><widget class="QLabel" name="lblPackageCaption"><property name="text"><string>Tour Packages</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string notr="true">color: #e2edf7; font-size: 12px;</string></property></widget></item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QFrame" name="frameTourists">
+        <property name="styleSheet"><string notr="true">QFrame#frameTourists { background: rgba(15,35,57,205); border: 1px solid rgba(255,255,255,110); border-radius: 8px; }</string></property>
+        <layout class="QVBoxLayout" name="touristStatsLayout">
+         <item><widget class="QLabel" name="lblTouristCount"><property name="text"><string>0</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string notr="true">color: white; font-size: 25px; font-weight: 800;</string></property></widget></item>
+         <item><widget class="QLabel" name="lblTouristCaption"><property name="text"><string>Registered Tourists</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string notr="true">color: #e2edf7; font-size: 12px;</string></property></widget></item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QFrame" name="frameBookings">
+        <property name="styleSheet"><string notr="true">QFrame#frameBookings { background: rgba(15,35,57,205); border: 1px solid rgba(255,255,255,110); border-radius: 8px; }</string></property>
+        <layout class="QVBoxLayout" name="bookingStatsLayout">
+         <item><widget class="QLabel" name="lblBookingCount"><property name="text"><string>0</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string notr="true">color: white; font-size: 25px; font-weight: 800;</string></property></widget></item>
+         <item><widget class="QLabel" name="lblBookingCaption"><property name="text"><string>Confirmed Bookings</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="styleSheet"><string notr="true">color: #e2edf7; font-size: 12px;</string></property></widget></item>
+        </layout>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item><spacer name="topSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>70</height></size></property></spacer></item>
+    <item>
+     <layout class="QGridLayout" name="gridLayout">
+      <property name="horizontalSpacing"><number>22</number></property><property name="verticalSpacing"><number>18</number></property>
+      <item row="0" column="0"><widget class="QPushButton" name="btnAddPackage"><property name="text"><string>＋  Add Tour Package</string></property></widget></item>
+      <item row="0" column="1"><widget class="QPushButton" name="btnRegisterTourist"><property name="text"><string>＋  Register Tourist</string></property></widget></item>
+      <item row="1" column="0"><widget class="QPushButton" name="btnFindPackage"><property name="text"><string>⌕  Find Tour Packages</string></property></widget></item>
+      <item row="1" column="1"><widget class="QPushButton" name="btnFindTourist"><property name="text"><string>♙  Tourists &amp; Bookings</string></property></widget></item>
+     </layout>
+    </item>
+    <item><spacer name="bottomSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>80</height></size></property></spacer></item>
+    <item><widget class="QLabel" name="lblFooter"><property name="text"><string>Local tourism management • Zlín, Czech Republic</string></property><property name="alignment"><set>Qt::AlignRight</set></property><property name="styleSheet"><string notr="true">color: white; background: rgba(15,35,57,150); padding: 6px; border-radius: 4px;</string></property></widget></item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar"><property name="geometry"><rect><x>0</x><y>0</y><width>1000</width><height>22</height></rect></property></widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

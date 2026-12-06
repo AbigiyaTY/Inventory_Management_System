@@ -1,0 +1,46 @@
+{
+    "schemaVersion": 2,
+    "packages": [
+        {
+            "id": 1,
+            "packageName": "Baťa Architecture & City Tour",
+            "category": "Architecture & History",
+            "description": "Discover how the Baťa company shaped modern Zlín. This guided-style city experience introduces the city's functionalist architecture and important Baťa-era landmarks.",
+            "attractions": "Baťa Skyscraper (Building 21), Tomáš Baťa Memorial, former Baťa factory complex, Baťa residential district",
+            "durationHours": 3,
+            "priceCZK": 450,
+            "meetingPoint": "Baťa Skyscraper (Building 21), Zlín"
+        },
+        {
+            "id": 2,
+            "packageName": "Zoo Zlín & Lešná Castle Day",
+            "category": "Nature & Family",
+            "description": "A full-day family experience combining the Zlín Zoo with a visit to the historic Lešná Castle and its surrounding grounds.",
+            "attractions": "Zoo Zlín, Lešná Castle, castle park and gardens",
+            "durationHours": 5,
+            "priceCZK": 590,
+            "meetingPoint": "Main entrance to Zoo Zlín, Lešná"
+        },
+        {
+            "id": 3,
+            "packageName": "Zlín Industrial Heritage Walk",
+            "category": "Industrial Heritage",
+            "description": "Explore the former industrial heart of Zlín and learn about the development of the Baťa shoe company and its influence on the city's layout.",
+            "attractions": "Former Baťa factory complex, Baťa Institute area, Building 21 surroundings",
+            "durationHours": 2,
+            "priceCZK": 300,
+            "meetingPoint": "Baťa Institute area, Vavrečkova Street, Zlín"
+        },
+        {
+            "id": 4,
+            "packageName": "Zlín Green & Culture Walk",
+            "category": "Culture & City Life",
+            "description": "A relaxed city walk connecting selected green spaces, cultural places and viewpoints around Zlín's city centre.",
+            "attractions": "Zlín city centre, selected parks, cultural venues and viewpoints",
+            "durationHours": 2,
+            "priceCZK": 250,
+            "meetingPoint": "Náměstí Míru, Zlín"
+        }
+    ],
+    "tourists": []
+}

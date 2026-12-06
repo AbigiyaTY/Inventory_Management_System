@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>FindTourist</class>
+ <widget class="QDialog" name="FindTourist">
+  <property name="windowTitle"><string>Find Tourists and Manage Bookings</string></property>
+  <property name="minimumSize"><size><width>900</width><height>540</height></size></property>
+  <property name="styleSheet"><string notr="true">QDialog { background: #f5f7fa; } QLabel { color: #233044; } QLineEdit, QComboBox { background: white; border: 1px solid #cbd5e1; border-radius: 5px; padding: 6px; } QPushButton { padding: 7px 14px; border-radius: 5px; }</string></property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item><widget class="QLabel" name="lblHeading"><property name="text"><string>Tourists and tour bookings</string></property><property name="styleSheet"><string notr="true">font-size: 19px; font-weight: 700; color: #173b63;</string></property></widget></item>
+   <item>
+    <layout class="QHBoxLayout" name="searchLayout">
+     <item><widget class="QLabel" name="lblTouristName"><property name="text"><string>Search</string></property></widget></item>
+     <item><widget class="QLineEdit" name="txtTouristName"><property name="placeholderText"><string>Tourist name, package or passport number...</string></property></widget></item>
+     <item><widget class="QLabel" name="lblStatus"><property name="text"><string>Status</string></property></widget></item>
+     <item><widget class="QComboBox" name="cmbBookingStatus"/></item>
+     <item><widget class="QPushButton" name="btnFind"><property name="text"><string>Search</string></property><property name="styleSheet"><string notr="true">background: #1769aa; color: white; font-weight: 600;</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnRefresh"><property name="text"><string>Refresh</string></property></widget></item>
+    </layout>
+   </item>
+   <item><widget class="QTableView" name="tableView"><property name="alternatingRowColors"><bool>true</bool></property><property name="sortingEnabled"><bool>true</bool></property></widget></item>
+   <item><widget class="QLabel" name="lblSearchStatus"><property name="text"><string/></property><property name="wordWrap"><bool>true</bool></property><property name="styleSheet"><string notr="true">color: #475569; padding: 4px;</string></property></widget></item>
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <item><widget class="QPushButton" name="btnRegisterTourist"><property name="text"><string>Register Tourist</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnViewDetails"><property name="text"><string>View Details</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnCancelBooking"><property name="text"><string>Cancel Booking</string></property><property name="styleSheet"><string notr="true">color: #a15c00;</string></property></widget></item>
+     <item><spacer name="buttonSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+     <item><widget class="QPushButton" name="btnEditTourist"><property name="text"><string>Edit Selected</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnDeleteTourist"><property name="text"><string>Delete Selected</string></property><property name="styleSheet"><string notr="true">color: #b42318;</string></property></widget></item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
